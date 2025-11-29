@@ -1,0 +1,140 @@
+
+body:not(.home-page) {
+    font-family: Arial, sans-serif;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    
+
+    justify-content: flex-start; 
+
+    min-height: 100vh; 
+    margin: 0;
+    background-color: #1891c5; 
+    padding-top: 50px; 
+    
+    
+    background-image: url('../decoraciones/pingui.gif'); 
+    background-repeat: no-repeat; 
+    background-position: center bottom; 
+    background-size: auto 60%; 
+    background-attachment: fixed; 
+    margin-top: 100px; 
+}
+
+
+.header-login {
+    background-color: #000;
+    padding: 15px 30px; 
+    border-radius: 8px; 
+    margin-bottom: 30px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    width: 80%; 
+    max-width: 400px; 
+    text-align: center; 
+    z-index: 10; 
+}
+
+.header-login h2 {
+    color: #fff; 
+    margin: 0; 
+    font-size: 28px; 
+}
+
+
+form {
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    width: 80%;
+    max-width: 400px;
+    z-index: 10;
+    
+     
+    margin-bottom: 250px; 
+}
+
+input[type="email"],
+input[type="password"] {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button[type="submit"] {
+    background-color: #007bff; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3; 
+}
+
+#mensaje {
+    color: red;
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+.home-page { 
+    font-family: Arial, sans-serif;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    
+    min-height: 100vh; 
+    margin: 0;
+    padding: 20px;
+    background-color: #000000ec; 
+    background-image: none; 
+}
+.fire{color: #e4862f;}
+
+
+.home-page h1 {
+    margin-bottom: 20px;
+}
+.video-sin-borde {
+   
+    border: none; 
+    box-shadow: none; 
+    
+   
+    border-radius: 15px; 
+    margin-top: 20px;
+    margin-bottom: 20px; 
+}
+.separador-gif {
+    margin: 20px 0; 
+}
+
+.small-gif {
+    
+    width: 120px; 
+    height: auto; 
+    border-radius: 10px; 
+
+}
+
+
+#cerrar {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #dc3545; 
+    border: none;
+    border-radius: 5px;
+}
